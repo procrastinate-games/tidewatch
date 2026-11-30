@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "slug": "tidewatch",
+  "status": "draft",
+  "title": "Tidewatch",
+  "shortDescription": "Ring bells, raise the tide and surf your own waves.",
+  "description": "You keep the lighthouse in a drowned city. Ring bells to move the water and send waves, then leap from their crests and ride them through seven short parts. Five hidden seals wait for those who master the waves.",
+  "primaryCategory": "Adventure",
+  "categories": [
+    "Adventure",
+    "Platformer"
+  ],
+  "dimension": "3D",
+  "controls": [
+    "A / D or arrow keys: walk and swim",
+    "Space: jump",
+    "E: ring a bell or open the door",
+    "Q: send a wave with the hand bell",
+    "R: restart the part. H: show the hint",
+    "F: full screen. Tab: language"
+  ],
+  "languages": "English, Russian",
+  "saveNote": "Your progress, your language and a record of each play (time and tries) stay in this browser. Nothing is sent anywhere.",
+  "coverAlt": "A keeper surfs a glowing wave between two bells in a flooded city at night, with a lighthouse and a full moon behind.",
+  "accent": "purple",
+  "startQuery": "",
+  "featured": false,
+  "showSource": false,
+  "supportedDevices": [
+    "desktop"
+  ],
+  "useCustomDomain": true
+}
