@@ -16,6 +16,6 @@ Read on 2026-12-01 from `procrastinate-games/game-template` at
 
 ## Exceptions from the platform rules
 
-- **Desktop only: awaiting the owner's approval.** The game needs a keyboard; there are no
-  touch controls. `supportedDevices` says `desktop`. Do not publish before the owner has
-  approved this here.
+- **Desktop only: approved by the owner on 2026-12-01.** The game is released for computers
+  with a keyboard; there are no touch controls, and `supportedDevices` says `desktop`. Adding
+  touch controls ends this exception.
