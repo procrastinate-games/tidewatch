@@ -1,0 +1,35 @@
+{
+  "schema": "game-ai-usage/report@2",
+  "report_id": "7d8876c3-5312-4027-aac0-eff7573c5e94",
+  "repo": "procrastinate-games/tidewatch",
+  "date": "2026-12-01",
+  "accuracy": "exact",
+  "models": [
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "price_tier": null,
+      "calls": 273,
+      "input_tokens": 624,
+      "output_tokens": 470800,
+      "reasoning_tokens": null,
+      "cache_read_tokens": 120251326,
+      "cache_write_tokens": 1670010,
+      "cache_write_5m_tokens": 0,
+      "cache_write_1h_tokens": 1670010
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "price_tier": "base",
+      "calls": 2,
+      "input_tokens": 4,
+      "output_tokens": 1380,
+      "reasoning_tokens": null,
+      "cache_read_tokens": 4147,
+      "cache_write_tokens": 17738,
+      "cache_write_5m_tokens": 17738,
+      "cache_write_1h_tokens": 0
+    }
+  ]
+}
