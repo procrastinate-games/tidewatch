@@ -1,0 +1,22 @@
+{
+  "schema": "game-ai-usage/report@2",
+  "report_id": "8c08f6e2-b9d3-4678-8fac-e3e64c7510a9",
+  "repo": "procrastinate-games/tidewatch",
+  "date": "2026-11-30",
+  "accuracy": "exact",
+  "models": [
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "price_tier": null,
+      "calls": 133,
+      "input_tokens": 308,
+      "output_tokens": 346122,
+      "reasoning_tokens": null,
+      "cache_read_tokens": 40461612,
+      "cache_write_tokens": 1468979,
+      "cache_write_5m_tokens": 136370,
+      "cache_write_1h_tokens": 1332609
+    }
+  ]
+}
